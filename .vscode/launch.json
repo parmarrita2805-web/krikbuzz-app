@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug API Server",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/src/index.js",
+      "runtimeArgs": ["--no-warnings"],
+      "env": {
+        "PORT": "3001",
+        "NODE_ENV": "development"
+      },
+      "console": "integratedTerminal",
+      "restart": true
+    },
+    {
+      "name": "Debug Unit + Contract Tests",
+      "type": "node",
+      "request": "launch",
+      "runtimeArgs": ["--no-warnings", "--test"],
+      "args": [
+        "${workspaceFolder}/server/test/unit.test.js",
+        "${workspaceFolder}/server/test/contract.test.js"
+      ],
+      "console": "integratedTerminal"
+    }
+  ]
+}

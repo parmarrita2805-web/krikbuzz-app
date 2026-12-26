@@ -1,0 +1,14 @@
+{
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/node_modules": true,
+    "client/dist": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "server/data": true,
+    "client/dist": true
+  }
+}
